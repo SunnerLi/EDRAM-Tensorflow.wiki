@@ -4,7 +4,7 @@
 
 Abstract
 ---
-This is the re-implementation of the original paper - Enriched Deep Recurrent Visual Attention Model. In September 2017, there's only one [implementation](https://github.com/ablavatski/EDRAM) which is written in theano. This repository tries to re-write as the tensorflow version.  
+This is the re-implementation of the original paper - Enriched Deep Recurrent Visual Attention Model[1]. Moreover, it's the improvement toward the deepmind original paper([re-write repo](https://github.com/SunnerLi/ram)). In September 2017, there's only one [implementation](https://github.com/ablavatski/EDRAM) which is written in theano. This repository tries to re-write as the tensorflow version.  
 
 Model Structure
 ---
@@ -54,3 +54,7 @@ Issue
 I following the whole process which are written in theano. However, the slow converge phenomenon it shows. I think there're 2 possible reasons.    
 1. I didn't use LSTM API correctly, so the model didn't use the temporal information to get more accurate location result.
 2. In the original implementation, the authors define spacial batch normalization and mlp batch normalization by themselves. However, to simplify the work, I just use `SpatialTransformer2dAffineLayer` to perform spacial transformation mechanism which is provided by tensorlayer. Maybe this change influence the result.    
+
+Reference
+---
+...ref...
