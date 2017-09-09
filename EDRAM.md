@@ -44,9 +44,10 @@ $ luajit download_mnist.lua
 5. generate the data
 ```
 $ luajit mnist_cluttered_gen.lua
-$ mkdir data
-$ python mnist_cluttered.py --path data
+$ python mnist_cluttered.py --path mnist_clusttered.hdf5
 ```
+
+The mnist_clusttered.hdf5 is the final dataset file.    
 
 Issue
 ---
