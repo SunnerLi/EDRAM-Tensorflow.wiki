@@ -13,8 +13,24 @@ Model Structure
 
 How to Get Training Data
 ---
+This paragraph arranges the order step how to collect the training data.
+To be notice, you should install the **lua** interpreter and **torch** before generating the data.
+1. install luajit
+```
+sudo apt-get install luajit
+```
 
-hi
+2. clone the DeepMind repository and download the data
+```
+$ git clone https://github.com/ablavatski/mnist-cluttered.git
+$ luajit download_mnist.lua
+```
+
+3. generate the data
+```
+luajit mnist_cluttered_gen.lua
+python mnist_cluttered.py --path
+```
 
 Issue
 ---
