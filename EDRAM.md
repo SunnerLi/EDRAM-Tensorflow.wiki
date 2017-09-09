@@ -52,7 +52,7 @@ The mnist_clusttered.hdf5 is the final dataset file.
 Issue
 ---
 I following the whole process which are written in theano. However, the slow converge phenomenon it shows. I think there're 2 possible reasons.    
-1. I didn't use LSTM API correctly, so the model didn't use the temporal information to get more accurate location result.
+1. I might use LSTM API incorrectly, so the model didn't use the temporal information to get more accurate location result. 
 2. In the original implementation, the authors define spacial batch normalization and mlp batch normalization by themselves. However, to simplify the work, I just use `SpatialTransformer2dAffineLayer` to perform spacial transformation mechanism which is provided by tensorlayer. Maybe this change influence the result.    
 
 Reference
