@@ -37,6 +37,7 @@ $ source ~/.bashrc
 4. clone the DeepMind repository and download the data
 ```
 $ git clone https://github.com/ablavatski/mnist-cluttered.git
+$ cd mnist-cluttered
 $ luajit download_mnist.lua
 ```
 
