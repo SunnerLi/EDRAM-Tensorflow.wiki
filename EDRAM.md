@@ -57,4 +57,4 @@ I following the whole process which are written in theano. However, the slow con
 
 Reference
 ---
-...ref...
+[1]	A.Ablavatski, S.Lu, andJ.Cai, “Enriched Deep Recurrent Visual Attention Model for Multiple Object Recognition,” _Arxiv_, 2017.
