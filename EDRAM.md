@@ -4,7 +4,7 @@
 
 Abstract
 ---
-This is the re-implementation of the original paper - Enriched Deep Recurrent Visual Attention Model[1]. Moreover, it's the improvement toward the deepmind original paper([re-write repo](https://github.com/SunnerLi/ram)). In September 2017, there's only one [implementation](https://github.com/ablavatski/EDRAM) which is written in theano. This repository tries to re-write as the tensorflow version.  
+This is the re-implementation of the original paper - Enriched Deep Recurrent Visual Attention Model[1]. Moreover, it's the improvement toward the deepmind original paper([repo](https://github.com/SunnerLi/ram)). In September 2017, there's only one [implementation](https://github.com/ablavatski/EDRAM) which is written in theano. This repository tries to re-write as the tensorflow version.  
 
 Model Structure
 ---
