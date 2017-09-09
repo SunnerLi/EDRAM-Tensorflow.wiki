@@ -17,19 +17,34 @@ This paragraph arranges the order step how to collect the training data.
 To be notice, you should install the **lua** interpreter and **torch** before generating the data.
 1. install luajit
 ```
-sudo apt-get install luajit
+$ sudo apt-get install luajit
 ```
 
-2. clone the DeepMind repository and download the data
+2. install torch by the official web steps
+(This step might cost some time...)
+```
+$ git clone https://github.com/torch/distro.git ~/torch --recursive
+$ cd ~/torch; bash install-deps;
+$ ./install.sh
+```
+
+3. Add torch environment PATH
+```
+$ export LD_LIBRARY_PATH=/home/sunner/torch/install/bin/torch-activate
+$ source ~/.bashrc
+```
+
+4. clone the DeepMind repository and download the data
 ```
 $ git clone https://github.com/ablavatski/mnist-cluttered.git
 $ luajit download_mnist.lua
 ```
 
-3. generate the data
+5. generate the data
 ```
-luajit mnist_cluttered_gen.lua
-python mnist_cluttered.py --path
+$ luajit mnist_cluttered_gen.lua
+$ mkdir data
+$ python mnist_cluttered.py --path data
 ```
 
 Issue
