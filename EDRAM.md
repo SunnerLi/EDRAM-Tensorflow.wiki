@@ -47,7 +47,7 @@ $ luajit mnist_cluttered_gen.lua
 $ python mnist_cluttered.py --path mnist_clusttered.hdf5
 ```
 
-The mnist_clusttered.hdf5 is the final dataset file.    
+The `mnist_clusttered.hdf5` is the final dataset file.    
 
 Issue
 ---
