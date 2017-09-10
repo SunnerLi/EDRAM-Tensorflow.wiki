@@ -6,10 +6,18 @@ Abstract
 ---
 This is the re-implementation of the original paper - Enriched Deep Recurrent Visual Attention Model[1]. Moreover, it's the improvement toward the deepmind original paper([repo](https://github.com/SunnerLi/ram)). In September 2017, there's only one [implementation](https://github.com/ablavatski/EDRAM) which is written in theano. As the result, I tries to re-write as the tensorflow version. To be notice, **this is not the official repository**.    
 
+<br/>
+
 Model Structure
 ---
 
 ![](https://github.com/SunnerLi/EDRAM-Tensorflow/blob/master/img/structure.jpg)
+
+Issue
+---
+I following the whole process which are written in theano. However, the slow converge phenomenon it shows. I think there're 2 possible reasons.    
+1. I might use LSTM API incorrectly, so the model didn't use the temporal information to get more accurate location result. 
+2. In the original implementation, the authors define spacial batch normalization and mlp batch normalization by themselves. However, to simplify the work, I just use `SpatialTransformer2dAffineLayer` to perform spacial transformation mechanism which is provided by tensorlayer. Maybe this change influence the result.    
 
 How to Get Training Data
 ---
@@ -48,12 +56,6 @@ $ python mnist_cluttered.py --path mnist_clusttered.hdf5
 ```
 
 The `mnist_clusttered.hdf5` is the final dataset file.    
-
-Issue
----
-I following the whole process which are written in theano. However, the slow converge phenomenon it shows. I think there're 2 possible reasons.    
-1. I might use LSTM API incorrectly, so the model didn't use the temporal information to get more accurate location result. 
-2. In the original implementation, the authors define spacial batch normalization and mlp batch normalization by themselves. However, to simplify the work, I just use `SpatialTransformer2dAffineLayer` to perform spacial transformation mechanism which is provided by tensorlayer. Maybe this change influence the result.    
 
 Reference
 ---
