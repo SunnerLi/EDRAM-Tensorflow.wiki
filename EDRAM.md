@@ -19,6 +19,8 @@ I following the whole process which are written in theano. However, the slow con
 1. I might use LSTM API incorrectly, so the model didn't use the temporal information to get more accurate location result. 
 2. In the original implementation, the authors define spacial batch normalization and mlp batch normalization by themselves. However, to simplify the work, I just use `SpatialTransformer2dAffineLayer` to perform spacial transformation mechanism which is provided by tensorlayer. Maybe this change influence the result.    
 
+<br/>
+
 How to Get Training Data
 ---
 This paragraph arranges the order step how to collect the training data.
@@ -56,6 +58,8 @@ $ python mnist_cluttered.py --path mnist_clusttered.hdf5
 ```
 
 The `mnist_clusttered.hdf5` is the final dataset file.    
+
+<br/>
 
 Reference
 ---
