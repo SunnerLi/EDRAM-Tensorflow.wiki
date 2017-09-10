@@ -9,7 +9,7 @@ This is the re-implementation of the original paper - Enriched Deep Recurrent Vi
 Model Structure
 ---
 
-...graph...
+![](https://github.com/SunnerLi/EDRAM-Tensorflow/blob/master/img/structure.jpg)
 
 How to Get Training Data
 ---
